@@ -1,4 +1,4 @@
-# 🎨 ITom Dev | Interactive 3D WebGL Portfolio
+# 🎨 Hatim Sampalwala — Interactive 3D Portfolio
 
 <div align="center">
   <img src="https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react" alt="React" />
@@ -10,86 +10,62 @@
 
 <br/>
 
-Welcome to the open-source repository of **Tomasz "ITom" Szmajda's** interactive 3D Web Developer portfolio. This project pushes the limits of modern web technologies by blending spatial WebGL computing, complex React ecosystems, and highly optimized frontend engineering.
+The interactive 3D portfolio of **Hatim Sampalwala** — a Management & Marketing student in Mumbai specializing in digital marketing, SEO, social media and ecommerce. Visitors walk through a hand-drawn 3D corridor and step into rooms covering experience, projects, education, skills and contact.
 
 > [!NOTE]
-> Ensure hardware acceleration is enabled in your browser settings to experience the smooth 60 FPS high-tier rendering of this application.
+> Enable hardware acceleration in your browser for the smoothest experience.
 
-## 🚀 Key Performance Architectures (2026 Standards)
+## 🗺️ Rooms
 
-This application is strictly optimized for cross-device operability, achieving zero lag spikes even on mobile processors through several bespoke architectural implementations:
+- **The Gallery** — experience & projects on hanging cards (Django, The Social Edit, Toy Kingdom, Sushil Finance, Fulus, Talaash, Digital Nexus, and the OneStop App project).
+- **The Studio** — marketing, SEO, content and social-media work shown on a tower of screens.
+- **About** — a paper-airplane flight through intro, experience highlights, education (Jai Hind College, St. Xavier) and skill balloons.
+- **Contact** — floating barrels linking to LinkedIn, email and phone, plus a message-in-a-bottle form.
 
-1. **Invisible Semantic SEO Fallback:** Bypasses WebGL canvas SEO limitations via strategic `sr-only-seo` indexing DOM injections, rendering fully visible semantic trees to native search-engine crawlers without mounting heavy bundles.
-2. **Asynchronous Shader Compilation:** Enforces `gl.compileAsync` during the Preloading phase inside a hidden `RoomWarmup` Suspense boundary. This allows Three.js to pre-compile complex materials asynchronously without blocking the main React update thread.
-3. **Baked Global Tinting & Lighing Extraction:** Replaced real-time WebGL shadow maps and infinite light rays with baked-in global textures (`apply_global_tint.js`), dropping the GPU compute overhead entirely while maintaining visual depth.
-4. **DOM Mutation Bypassing:** Critical animation properties (like SVG preloader states tracking 130+ concurrent HTTP texture requests) write directly to the `ref.current.style`, intentionally bypassing React’s `setState` render cycles to conserve CPU.
-5. **Adaptive Device Tiering:** Auto-detects `navigator.deviceMemory`, hardware concurrency, and viewport sizes to scale WebGL resolutions (`dpr`), antialiasing algorithms, and texture loading strictness on the fly.
+## 🛠️ Local Development
 
----
+Requires Node.js v20+.
 
-## 🏗️ 3D Scene Architecture
+```bash
+# 1. Install dependencies
+npm install
 
-```mermaid
-graph TD;
-    A[App.jsx] --> B[SceneProvider Context];
-    A --> C[canvas];
-    A --> D[2D DOM / SEO / HUD];
-    
-    C --> E[Experience.jsx];
-    E --> F[RoomWarmup Pre-compiler];
-    E --> G[Infinite Corridor Manager];
-    
-    G --> H[Gallery Room];
-    G --> I[Studio Room];
-    G --> J[Contact Room];
-    G --> K[About Room];
-    
-    H -.-> L{useTexture & useGLTF};
-    L -.-> M(GPU Memory);
+# 2. Start the dev server
+npm run dev
+
+# 3. Production build / preview
+npm run build && npm run preview
 ```
 
----
+## ✏️ Editing Content
 
-## 🛠️ Local Development Setup
+Most of the portfolio content lives in a few files:
 
-To run this application natively on your local machine:
+- **Experience & project cards:** `src/components/canvas/rooms/Gallery/GalleryRoom.jsx` (`UNIQUE_PROJECTS`).
+- **Studio screens:** `src/components/canvas/rooms/Studio/contentData.js`.
+- **About fly-through** (intro, experience, education, skills): `src/components/canvas/rooms/About/InfiniteSkyManager.jsx`.
+- **Hero name & tagline:** `src/components/canvas/corridor/HeroText.jsx`.
+- **Contact links:** `src/components/canvas/rooms/Contact/ContactRoom.jsx`.
+- **SEO / meta / social preview:** `index.html` (update the `hatimsampalwala.com` placeholder to your real domain before deploying).
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/ITomPoland/portfolio-itom.git
-   cd portfolio-itom
-   ```
+### Contact form (message-in-a-bottle)
 
-2. **Install dependencies:**
-   Make sure you are on Node.js v20+.
-   ```bash
-   npm install
-   ```
+The Contact room's bottle form posts to [Web3Forms](https://web3forms.com). Create a free access key with your email and paste it into `WEB3FORMS_KEY` in `src/components/canvas/rooms/Contact/MessagePaper.jsx`. The EMAIL and PHONE barrels work without any setup.
 
-3. **Start the local Dev Server:**
-   ```bash
-   npm run dev
-   ```
+### Regenerating textures
 
-> [!IMPORTANT]
-> Since this project heavily utilizes `vite-plugin-compression` and hundreds of high-res textures, your initial local load might take a few seconds as the dev-server buffers asset delivery. For performance testing, always run `npm run build && npm run preview`.
+The hand-drawn cards, skill balloons, education islands and social preview image are generated by scripts:
 
-## 🤝 Contributing & Feedback
+```bash
+node scripts/generate-hatim-textures.mjs   # gallery cards + skill balloons
+node scripts/generate-hatim-islands.mjs    # About education islands
+node scripts/generate-hatim-og.mjs         # public/og-image.webp
+```
 
-All PRs improving the shader physics, 3D math logic, or component memoization runtimes are welcome. Please refer to our new `.github` Issue and Pull Request templates when submitting!
+## 🙏 Credits
 
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingRoom`)
-
+Built on the open-source 3D portfolio engine by [Tomasz "ITom" Szmajda](https://github.com/ITomPoland/portfolio-itom) (MIT). The interactive WebGL framework, hand-drawn art direction and room mechanics are his work; the content, copy and personalization here are Hatim Sampalwala's.
 
 ## License
 
-The code in this repository is licensed under the [MIT License](LICENSE). 
-**Note:** All personal assets, 3D textures, images, and copywriting are copyright of Tomasz Szmajda and may not be reused or reproduced without explicit permission.
-3. Commit your Changes (`git commit -m 'feat: Added realistic liquid simulation to Contact Room'`)
-4. Push to the Branch (`git push origin feature/AmazingRoom`)
-5. Open a Pull Request
-
----
-
-*Designed and Developed by [Tomasz Szmajda (ITom Dev)](https://itomdev.com).*
+Code is licensed under the [MIT License](LICENSE).

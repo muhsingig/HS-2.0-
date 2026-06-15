@@ -32,47 +32,110 @@ export const GALLERY_INTERACTION_AUDIO_SETTINGS = {
     rolloff: 2        // How fast the sound fades away (exponential)
 };
 
-// Define the unique projects and their textures
+// Hatim's experience & projects, displayed as hanging cards.
+// All cards share the generic hand-drawn card front/back; the text on
+// each card comes from this data (title/subtitle/period on the front,
+// description + skills on the back). `url: null` hides the OPEN button.
 const UNIQUE_PROJECTS = [
     {
-        id: 'monetune',
-        title: 'MONETUNE',
-        front: '/textures/gallery/monetuneprzod.webp',
-        painted: '/textures/gallery/monetuneprzod_painted.webp',
-        url: 'https://monetune.pl',
-        description: 'MoneTune is a step-by-step blueprint that teaches beginners how to generate passive income using AI-created music. Without any musical skills, you will learn how to easily produce professional tracks, publish them on platforms like Spotify, and monetize your digital assets.',
-        techStack: ['/textures/gallery/wordpresslogo.webp', '/textures/gallery/elementorlogo.webp', '/textures/gallery/phplogo.webp', '/textures/gallery/csslogo.webp']
+        id: 'django',
+        title: 'DJANGO',
+        subtitle: 'Solutions Intern',
+        period: 'Mar 2026 – Present',
+        tag: 'EXPERIENCE',
+        front: '/textures/gallery/cardfront.webp',
+        painted: '/textures/gallery/cardfront_painted.webp',
+        url: null,
+        description: 'Solutions Intern at Django, Mumbai (on-site). Working on social media marketing and dashboard metrics — tracking campaigns and turning numbers into insights.',
+        skills: ['Social Media Marketing', 'Dashboard Metrics']
     },
     {
-        id: 'timber',
-        title: 'TIMBERKITTY',
-        front: '/textures/gallery/timberkittyprzod.webp',
-        painted: '/textures/gallery/timberkittyprzod_painted.webp',
-        url: 'https://timberkitty.netlify.app',
-        description: 'TimberKitty is an addictive, free-to-play browser arcade game built in pure JavaScript. Players control a lumberjack cat to chop wood, save birds, complete daily missions, and compete on global leaderboards.',
-        techStack: ['/textures/gallery/jslogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp', '/textures/gallery/firebaselogo.webp']
+        id: 'socialedit',
+        title: 'THE SOCIAL EDIT',
+        subtitle: 'Social Media Manager',
+        period: 'Jan 2026 – Present',
+        tag: 'EXPERIENCE',
+        front: '/textures/gallery/cardfront.webp',
+        painted: '/textures/gallery/cardfront_painted.webp',
+        url: null,
+        description: 'Managing social media posts and engagement on Instagram, curating content for 2–3 brands per month.',
+        skills: ['Instagram', 'Content Curation', 'Engagement']
     },
     {
-        id: 'young',
-        title: 'YOUNG MULTI',
-        front: '/textures/gallery/youngmultiprzod.webp',
-        painted: '/textures/gallery/youngmultiprzod_painted.webp',
-        url: 'https://young-multi-strona.netlify.app',
-        description: 'A sleek, modern concept website dedicated to the Polish rapper and creator Young Multi. It serves as a promotional landing page designed to highlight his personal brand, music, and online presence.',
-        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/tailwindlogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/netlifylogo.webp']
+        id: 'toykingdom',
+        title: 'TOY KINGDOM',
+        subtitle: 'Ecommerce & Social Media',
+        period: 'Aug 2025 – Present',
+        tag: 'EXPERIENCE',
+        front: '/textures/gallery/cardfront.webp',
+        painted: '/textures/gallery/cardfront_painted.webp',
+        url: null,
+        description: 'Managing Instagram & Facebook (1.6k+ followers) with 3–4 Reels and posts weekly. Supporting ecommerce tasks and customer queries — 88k+ profile visits in the last 30 days.',
+        skills: ['Social Media', 'Ecommerce', 'Customer Care']
     },
     {
-        id: 'bio',
-        title: 'BIO',
-        front: '/textures/gallery/bioprzod.webp',
-        painted: '/textures/gallery/bioprzod_painted.webp',
-        url: 'https://tomkingbio.netlify.app',
-        description: 'A fast, modern personal bio page serving as a central hub for my digital footprint. It showcases my latest coding projects, web development services, YouTube videos, and recommended music artists.',
-        techStack: ['/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp', '/textures/gallery/jslogo.webp', '/textures/gallery/netlifylogo.webp']
+        id: 'talaash',
+        title: 'TALAASH',
+        subtitle: 'Head of Dept. – Media',
+        period: 'Sep – Dec 2025',
+        tag: 'EXPERIENCE',
+        front: '/textures/gallery/cardfront.webp',
+        painted: '/textures/gallery/cardfront_painted.webp',
+        url: null,
+        description: 'Led the media department for Talaash, a Jai Hind College BMS initiative — owning social media and photography coverage.',
+        skills: ['Social Media', 'Photography', 'Leadership']
+    },
+    {
+        id: 'sushil',
+        title: 'SUSHIL FINANCE',
+        subtitle: 'SEO Intern',
+        period: 'Apr – Jun 2025',
+        tag: 'EXPERIENCE',
+        front: '/textures/gallery/cardfront.webp',
+        painted: '/textures/gallery/cardfront_painted.webp',
+        url: null,
+        description: 'Conducted SEO audits, performed keyword research, reviewed websites for speed, layout and content, and analyzed competitor sites to understand market trends.',
+        skills: ['SEO', 'Semrush', 'Ahrefs', 'Screaming Frog']
+    },
+    {
+        id: 'fulus',
+        title: 'FULUS',
+        subtitle: 'Content & Operations',
+        period: 'Sep 2024 – Present',
+        tag: 'EXPERIENCE',
+        front: '/textures/gallery/cardfront.webp',
+        painted: '/textures/gallery/cardfront_painted.webp',
+        url: null,
+        description: 'Creating and managing website content using AI tools, optimizing for SEO & AEO, collaborating with influencers, and managing order packing, delivery and logistics.',
+        skills: ['AI Content', 'SEO & AEO', 'Influencers', 'Logistics']
+    },
+    {
+        id: 'nexus',
+        title: 'DIGITAL NEXUS',
+        subtitle: 'Head of Dept. – Media',
+        period: 'Nov 2024 – Mar 2025',
+        tag: 'EXPERIENCE',
+        front: '/textures/gallery/cardfront.webp',
+        painted: '/textures/gallery/cardfront_painted.webp',
+        url: null,
+        description: 'Led the media department for Jai Hind College\'s digital initiative, designing creatives and managing visual content.',
+        skills: ['Canva', 'Design', 'Leadership']
+    },
+    {
+        id: 'onestop',
+        title: 'ONESTOP APP',
+        subtitle: 'Co-creator — Prototype',
+        period: 'Jai Hind E-Summit',
+        tag: 'PROJECT',
+        front: '/textures/gallery/cardfront.webp',
+        painted: '/textures/gallery/cardfront_painted.webp',
+        url: null,
+        description: 'A prototype app offering instant price comparison for rides and food delivery across Ola, Uber, Zomato, Swiggy and more. Built with Muhsin Gigani and Pavitra Rajpal, mentored by Dr. Rakhi Sharma, and demonstrated at the Jai Hind College Entrepreneurship Summit.',
+        skills: ['Product Thinking', 'Pitching', 'Teamwork']
     },
 ];
 
-const PROJECT_COUNT = 10; // Keep the count for the infinite scroll feel
+const PROJECT_COUNT = 8; // One card per role/project on the clothesline loop
 const GAP = 2.5;
 
 // Zmień te wartości aby dopasować proporcje ptaka (legacy ratio 1.41)
@@ -223,25 +286,8 @@ const GalleryRoom = ({ showRoom, onReady, isExiting, isWarmup }) => {
     const paintedTextures = useTexture(paintedUrls);
 
     // Load the universal back texture and the button texture conditionally
-    const backTextureRaw = useTexture(canHover ? '/textures/gallery/tylkartki_painted.webp' : '/textures/gallery/tylkartki.webp');
+    const backTextureRaw = useTexture(canHover ? '/textures/gallery/cardback_painted.webp' : '/textures/gallery/cardback.webp');
     const overlayTextureRaw = useTexture(canHover ? '/textures/gallery/przyciskdotylukartki_painted.webp' : '/textures/gallery/przyciskdotylukartki.webp');
-
-    // Preload tech stack logos to prevent stuttering on first flip
-    // We use the same conditional logic: painted on desktop, regular on touch
-    const allLogos = useMemo(() => {
-        const names = [
-            'csslogo', 'elementorlogo', 'firebaselogo', 'htmllogo',
-            'jslogo', 'netlifylogo', 'phplogo', 'reactlogo',
-            'tailwindlogo', 'wordpresslogo'
-        ];
-        return names.map(name => {
-            if (!canHover) return `/textures/gallery/${name}.webp`;
-            if (name === 'csslogo') return `/textures/gallery/css3logo_painted.webp`;
-            return `/textures/gallery/${name}_painted.webp`;
-        });
-    }, [canHover]);
-    
-    useTexture(allLogos);
 
     // Construct the full list of projects (repeated) with textures attached
     const projects = useMemo(() => {
@@ -268,22 +314,13 @@ const GalleryRoom = ({ showRoom, onReady, isExiting, isWarmup }) => {
                 overlayTextureRaw.colorSpace = THREE.SRGBColorSpace;
             }
 
-            // Map tech stack logos to the correct version (painted or regular)
-            const techStack = projectData.techStack.map(path => {
-                if (!canHover) return path; // Keep regular
-                const name = path.split('/').pop().replace('.webp', '');
-                if (name === 'csslogo') return '/textures/gallery/css3logo_painted.webp';
-                return `/textures/gallery/${name}_painted.webp`;
-            });
-
             return {
                 ...projectData,
                 index: i,
                 frontTexture: frontTex,
                 paintedTexture: (paintedTex !== frontTex && canHover) ? paintedTex : null,
                 backTexture: backTextureRaw,
-                buttonTexture: overlayTextureRaw,
-                techStack: techStack
+                buttonTexture: overlayTextureRaw
             };
         });
     }, [projectTextures, backTextureRaw, overlayTextureRaw]);
@@ -687,12 +724,16 @@ const ProjectCard = memo(forwardRef(({ index, project, clothespinTexture, curren
     const paperRef = useRef(); // Ref for the moving part (Paper)
     const materialRef = useRef();
     const textRef = useRef(); // Ref for the text that sticks to the paper
+    const subtitleRef = useRef(); // Role line on the card front
+    const periodRef = useRef(); // Dates line on the card front
+    const tagRef = useRef(); // EXPERIENCE / PROJECT tag on the card front
     const buttonGroupRef = useRef(); // Ref for the interactive back button
     const detailsGroupRef = useRef(); // Ref for the project details on the back
-    const techStackGroupRef = useRef(); // Ref for the tech stack section on the back
+    const techStackGroupRef = useRef(); // Ref for the skills section on the back
     const detailsTextRef1 = useRef();
     const detailsTextRef2 = useRef();
     const techTextRef = useRef();
+    const skillsTextRef = useRef();
     const openTextRef = useRef();
     const [hovered, setHovered] = useState(false);
     const [btnHovered, setBtnHovered] = useState(false);
@@ -958,29 +999,38 @@ const ProjectCard = memo(forwardRef(({ index, project, clothespinTexture, curren
                     }
                 };
                 applyOpacity(textRef);
+                applyOpacity(subtitleRef);
+                applyOpacity(periodRef);
+                applyOpacity(tagRef);
                 applyOpacity(detailsTextRef1);
                 applyOpacity(detailsTextRef2);
                 applyOpacity(techTextRef);
+                applyOpacity(skillsTextRef);
                 applyOpacity(openTextRef);
             }
         }
 
         // --- Zrównaj pozycję tekstu Z z animacją zaginania i falowania kartki (PRZÓD) ---
-        if (textRef.current && materialRef.current) {
-            const y = textRef.current.position.y;
+        if (materialRef.current) {
             const uBend = materialRef.current.bend;
             const uWindStrength = materialRef.current.windStrength || 0;
             const uTime = state.clock.getElapsedTime();
 
-            const bendAmount = Math.pow(y, 2.0) * uBend;
-            const totalWind = 0.02 + uWindStrength;
-            const flutter = Math.sin(uTime * 2.0 + y * 2.0) * totalWind * (1.0 + Math.abs(uBend * 3.0));
+            // All front-side texts follow the paper bend/flutter at their own Y
+            [textRef, subtitleRef, periodRef, tagRef].forEach((ref) => {
+                if (!ref.current) return;
+                const y = ref.current.position.y;
 
-            textRef.current.position.z = bendAmount + flutter + 0.02;
+                const bendAmount = Math.pow(y, 2.0) * uBend;
+                const totalWind = 0.02 + uWindStrength;
+                const flutter = Math.sin(uTime * 2.0 + y * 2.0) * totalWind * (1.0 + Math.abs(uBend * 3.0));
 
-            // Obrót tekstu by przylegał do krzywizny (pochodna dz/dy)
-            const dz_dy = 2.0 * y * uBend + 2.0 * Math.cos(uTime * 2.0 + y * 2.0) * totalWind * (1.0 + Math.abs(uBend * 3.0));
-            textRef.current.rotation.x = Math.atan(dz_dy);
+                ref.current.position.z = bendAmount + flutter + 0.02;
+
+                // Obrót tekstu by przylegał do krzywizny (pochodna dz/dy)
+                const dz_dy = 2.0 * y * uBend + 2.0 * Math.cos(uTime * 2.0 + y * 2.0) * totalWind * (1.0 + Math.abs(uBend * 3.0));
+                ref.current.rotation.x = Math.atan(dz_dy);
+            });
         }
 
         // --- Zrównaj pozycję przycisku Z z animacją pleców (TYŁ) ---
@@ -1137,7 +1187,8 @@ const ProjectCard = memo(forwardRef(({ index, project, clothespinTexture, curren
                     />
                 </mesh>
 
-                {/* === PRZYCISK: OPEN NA PLECACH KARTKI === */}
+                {/* === PRZYCISK: OPEN NA PLECACH KARTKI (only when a link exists) === */}
+                {project.url && (
                 <group
                     ref={buttonGroupRef}
                     position={[0, 0.75, 0]}
@@ -1193,6 +1244,7 @@ const ProjectCard = memo(forwardRef(({ index, project, clothespinTexture, curren
                         <meshBasicMaterial color="#e0e0e0" transparent={true} opacity={0} />
                     </mesh>
                 </group>
+                )}
 
                 {/* === TEKST NA PLECACH KARTKI (PROJECT DETAILS) === */}
                 <group
@@ -1210,7 +1262,7 @@ const ProjectCard = memo(forwardRef(({ index, project, clothespinTexture, curren
                         anchorY="middle"
                         fillOpacity={0} // Start hidden
                     >
-                        PROJECT DETAILS:
+                        DETAILS:
                     </Text>
 
                     <Text
@@ -1226,14 +1278,14 @@ const ProjectCard = memo(forwardRef(({ index, project, clothespinTexture, curren
                         textAlign="center"
                         fillOpacity={0} // Start hidden
                     >
-                        {project.description || "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco."}
+                        {project.description}
                     </Text>
                 </group>
 
-                {/* === SEKCJA TECH STACK NA PLECACH KARTKI === */}
+                {/* === SEKCJA SKILLS NA PLECACH KARTKI === */}
                 <group
                     ref={techStackGroupRef}
-                    position={[0, 0.30, 0]} // Pomiędzy Project Details a przyciskiem Open Project
+                    position={[0, 0.30, 0]} // Pomiędzy Details a przyciskiem Open Project
                     rotation={[Math.PI, 0, 0]}
                 >
                     <Text
@@ -1246,22 +1298,24 @@ const ProjectCard = memo(forwardRef(({ index, project, clothespinTexture, curren
                         anchorY="middle"
                         fillOpacity={0} // Start hidden
                     >
-                        TECH STACK
+                        SKILLS USED
                     </Text>
 
-                    {/* Kontener na loga układane poziomo */}
-                    <group position={[0, -0.05, 0.01]}>
-                        {project.techStack && project.techStack.map((logoPath, idx) => {
-                            // Rozstawienie kwadracików (4 sztuki wyśrodkowane)
-                            const spacing = 0.30;
-                            const startX = -((project.techStack.length - 1) * spacing) / 2;
-                            const xPos = startX + (idx * spacing);
-
-                            return (
-                                <TechStackLogo key={idx} path={logoPath} position={[xPos, 0, 0]} />
-                            );
-                        })}
-                    </group>
+                    <Text
+                        ref={skillsTextRef}
+                        position={[0, 0.02, 0.01]}
+                        fontSize={0.065}
+                        color="#333333"
+                        font="/fonts/CabinSketch-Bold.ttf"
+                        anchorX="center"
+                        anchorY="top"
+                        maxWidth={1.1}
+                        lineHeight={1.5}
+                        textAlign="center"
+                        fillOpacity={0} // Start hidden
+                    >
+                        {(project.skills || []).join('  •  ')}
+                    </Text>
                 </group>
 
                 {/* 
@@ -1279,15 +1333,66 @@ const ProjectCard = memo(forwardRef(({ index, project, clothespinTexture, curren
                 */}
                 <Text
                     ref={textRef}
-                    position={[0, 0.7, 0]} // Tylko dwa pierwsze parametry [X, Y] mają tutaj znaczenie
-                    fontSize={0.20}
+                    position={[0, 0.45, 0]} // Tylko dwa pierwsze parametry [X, Y] mają tutaj znaczenie
+                    fontSize={0.165}
                     color="#1c1c1c"
                     font="/fonts/CabinSketch-Bold.ttf"
                     anchorX="center"
                     anchorY="middle"
+                    maxWidth={1.25}
+                    textAlign="center"
+                    lineHeight={1.1}
                     fillOpacity={0} // Start hidden
                 >
                     {project.title}
+                </Text>
+
+                {/* Role line */}
+                <Text
+                    ref={subtitleRef}
+                    position={[0, 0.08, 0]}
+                    fontSize={0.10}
+                    color="#3a3a3a"
+                    font="/fonts/CabinSketch-Bold.ttf"
+                    anchorX="center"
+                    anchorY="middle"
+                    maxWidth={1.2}
+                    textAlign="center"
+                    lineHeight={1.2}
+                    fillOpacity={0} // Start hidden
+                >
+                    {project.subtitle || ''}
+                </Text>
+
+                {/* Period line */}
+                <Text
+                    ref={periodRef}
+                    position={[0, -0.22, 0]}
+                    fontSize={0.085}
+                    color="#555555"
+                    font="/fonts/CabinSketch-Regular.ttf"
+                    anchorX="center"
+                    anchorY="middle"
+                    maxWidth={1.2}
+                    textAlign="center"
+                    fillOpacity={0} // Start hidden
+                >
+                    {project.period || ''}
+                </Text>
+
+                {/* EXPERIENCE / PROJECT tag */}
+                <Text
+                    ref={tagRef}
+                    position={[0, -0.62, 0]}
+                    fontSize={0.07}
+                    color="#888888"
+                    font="/fonts/CabinSketch-Bold.ttf"
+                    anchorX="center"
+                    anchorY="middle"
+                    letterSpacing={0.15}
+                    fillOpacity={0} // Start hidden
+                >
+                    {project.tag || ''}
                 </Text>
 
                 <PositionalAudio
@@ -1338,21 +1443,6 @@ const RightSideHouses = ({ texture, baseWidth, baseHeight, cropAmount }) => {
                 transparent={true}
                 alphaTest={0.1}
                 side={THREE.DoubleSide}
-            />
-        </mesh>
-    );
-};
-
-// Sub-component for individual tech stack logos
-const TechStackLogo = ({ path, position }) => {
-    const texture = useTexture(path);
-
-    return (
-        <mesh position={position}>
-            <planeGeometry args={[0.17, 0.17]} />
-            <meshBasicMaterial color="#ffffff"
-                map={texture}
-                transparent={true}
             />
         </mesh>
     );

@@ -146,8 +146,11 @@ const SmoothButton = ({ texture, onClick, position, size, text, fontPath }) => {
     );
 };
 
-// Web3Forms API Key
-const WEB3FORMS_KEY = '2ceaee50-a31e-4936-98fc-ca9648b21cdd';
+// Web3Forms API Key — the message-in-a-bottle form submits here.
+// TODO (Hatim): create a free access key at https://web3forms.com using
+// hsampalwala@gmail.com, then paste it below so messages reach your inbox.
+// Until then, the EMAIL and PHONE barrels in the Contact room work directly.
+const WEB3FORMS_KEY = 'REPLACE_WITH_YOUR_WEB3FORMS_ACCESS_KEY';
 
 const MessagePaper = ({ position = [0, 0.05, 2], onSend }) => {
     const groupRef = useRef();
@@ -243,9 +246,9 @@ const MessagePaper = ({ position = [0, 0.05, 2], onSend }) => {
                 },
                 body: JSON.stringify({
                     access_key: WEB3FORMS_KEY,
-                    from_name: 'Portfolio Contact',
+                    from_name: 'Hatim Portfolio Contact',
+                    subject: subject || 'New message from your portfolio',
                     email: email,
-                    subject: subject,
                     message: message
                 })
             });

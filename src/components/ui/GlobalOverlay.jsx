@@ -508,7 +508,7 @@ const ContentCard = ({ content, isOpen, onClose, isMobile }) => {
                                 paddingBottom: '1rem',
                                 ...getStaggerStyle(200)
                             }}>
-                                <strong>{content.date}</strong>
+                                <strong>{content.dateLabel || content.date}</strong>
                                 {content.views && <span>{content.views} views</span>}
                             </div>
 
@@ -526,21 +526,23 @@ const ContentCard = ({ content, isOpen, onClose, isMobile }) => {
                                 {content.description}
                             </p>
 
-                            {/* Action Button */}
-                            <div style={{
-                                marginTop: 'auto',
-                                paddingTop: '1rem',
-                                ...getStaggerStyle(400)
-                            }}>
-                                <a
-                                    href={content.url}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="studio-action-button"
-                                >
-                                    Open Link ↗
-                                </a>
-                            </div>
+                            {/* Action Button (only when the item has a link) */}
+                            {content.url && (
+                                <div style={{
+                                    marginTop: 'auto',
+                                    paddingTop: '1rem',
+                                    ...getStaggerStyle(400)
+                                }}>
+                                    <a
+                                        href={content.url}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="studio-action-button"
+                                    >
+                                        Open Link ↗
+                                    </a>
+                                </div>
+                            )}
                         </>
                     )}
                 </div>

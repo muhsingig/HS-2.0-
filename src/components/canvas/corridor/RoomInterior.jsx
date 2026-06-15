@@ -20,9 +20,9 @@ const ROOM_CONFIG = {
 };
 
 const SUBTITLES = {
-    'THE GALLERY': 'Explore my creative projects',
-    'THE STUDIO': 'Watch behind the scenes',
-    'DEV DIARY': 'My development journey',
+    'THE GALLERY': 'Explore my experience & projects',
+    'THE STUDIO': 'My marketing, SEO & social work',
+    'DEV DIARY': 'My journey so far',
     "LET'S CONNECT": 'Get in touch with me'
 };
 
