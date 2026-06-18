@@ -34,7 +34,8 @@ const HeroText = ({ position = [0, 0.3, 0] }) => {
             const width = window.innerWidth;
             const minWidth = 320;
             const maxWidth = 1200;
-            const minScale = 0.65;
+            // Slightly smaller floor so the 5-letter "HATIM" keeps margin on narrow phones.
+            const minScale = 0.58;
             const maxScale = 1.0;
 
             const clampedWidth = Math.max(minWidth, Math.min(maxWidth, width));
@@ -140,7 +141,7 @@ const HeroText = ({ position = [0, 0.3, 0] }) => {
                     position={[letter.baseX, 0.2, 0]}
                     fontSize={0.9}
                     font={RUBIK_SCRIBBLE_URL}
-                    color="#ffffff"
+                    color="#EF9F27"
                     outlineWidth={0.012}
                     outlineColor="#1a1a1a"
                     anchorX="center"
@@ -159,7 +160,7 @@ const HeroText = ({ position = [0, 0.3, 0] }) => {
                     position={[word.baseX, -0.55, 0.3]}
                     fontSize={0.16}
                     font={CABIN_SKETCH_URL}
-                    color="#555555"
+                    color="#1D9E75"
                     anchorX="center"
                     anchorY="middle"
                     letterSpacing={0.04}

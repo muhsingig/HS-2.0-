@@ -83,7 +83,7 @@ const ScreenReaderOverlay = () => {
                         {currentRoom === 'contact' && (
                             <div aria-label="Contact room content">
                                 <h3>Contact Me</h3>
-                                <p>Find my social media links displayed as floating barrels. Click to visit my profiles on LinkedIn, GitHub, and other platforms.</p>
+                                <p>Find my contact links displayed as floating barrels — LinkedIn, email and phone — plus a message-in-a-bottle form.</p>
                             </div>
                         )}
                         {currentRoom === 'studio' && (

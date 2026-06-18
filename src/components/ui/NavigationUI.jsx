@@ -233,6 +233,17 @@ const NavigationUI = () => {
                 </button>
             )}
 
+            {/* Hero CTA - corridor only: jump straight to the Contact room */}
+            {hasEntered && !isInRoom && !isTeleporting && !isUIHidden && (
+                <button
+                    className="hero-cta-btn"
+                    onClick={() => { if (!isTeleporting) teleportTo('contact'); }}
+                    aria-label="Get in touch — go to the contact room"
+                >
+                    Get in touch
+                </button>
+            )}
+
             {/* Right side controls - Only visible after entering */}
             {hasEntered && (
                 <div className={`nav-controls ${isMenuOpen || isAudioMenuOpen ? 'menu-open' : ''} ${isUIHidden ? 'ui-hidden' : ''}`}>
@@ -240,7 +251,8 @@ const NavigationUI = () => {
                     <button
                         className={`nav-btn hamburger-btn ${isMenuOpen ? 'open' : ''}`}
                         onClick={() => setIsMenuOpen(!isMenuOpen)}
-                        aria-label="Toggle menu"
+                        aria-label={isMenuOpen ? 'Close map' : 'Open map'}
+                        title={isMenuOpen ? 'Close map' : 'Open map'}
                         aria-expanded={isMenuOpen}
                     >
                         <div className="hamburger-icon">

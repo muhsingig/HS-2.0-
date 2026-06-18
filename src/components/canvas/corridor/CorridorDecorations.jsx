@@ -397,32 +397,6 @@ const CorridorDecorations = ({ segmentLength, zOffset, corridorWidth = 4, corrid
             imageHeight: 1,
             offsetFromWall: 0.1
         },
-        {
-            z: zOffset - 40,         // Między Studio a About (relZ -34 do -46)
-            side: 'right',
-            width: 2.5,
-            height: 2.5 / 1.785,
-            y: 0.25,
-            id: 'frame-3',
-            signature: "Empty canvas!\nWant your art here?\nContact me!",
-            signatureX: 0,
-            signatureY: 0,
-            signatureSize: 0.12,
-            signatureColor: '#333333'
-        },
-        {
-            z: zOffset - 55,         // Między About a Connect (relZ -50 do -60)
-            side: 'left',
-            width: 2.5,
-            height: 2.5 / 1.785,
-            y: 0.35,
-            id: 'frame-4',
-            signature: "Empty canvas!\nWant your art here?\nContact me!",
-            signatureX: 0,
-            signatureY: 0,
-            signatureSize: 0.12,
-            signatureColor: '#333333'
-        },
     ], [zOffset]);
 
     // =============================================

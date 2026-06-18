@@ -16,7 +16,8 @@ export const AudioProvider = ({ children }) => {
     // Persist mute preference
     const [isMuted, setIsMuted] = useState(() => {
         const saved = localStorage.getItem('audio_muted');
-        return saved === 'true';
+        // Default to MUTED so audio never auto-plays for first-time visitors.
+        return saved === null ? true : saved === 'true';
     });
 
     // Persist volume preference (0.0 to 1.0)

@@ -950,7 +950,7 @@ const DoorSection = ({
             <group ref={groupRef}>
                 {/* Wall segment with door hole */}
                 <mesh position={[wallOffsetX, 0, 0]} geometry={wallWithHoleGeometry}>
-                    <meshBasicMaterial color="#e0e0e0" map={wallTexture} roughness={1} metalness={0} side={THREE.DoubleSide} />
+                    <meshBasicMaterial color="#FAEEDA" map={wallTexture} roughness={1} metalness={0} side={THREE.DoubleSide} />
                 </mesh>
 
                 {/* === ARROW DECORATION === */}
@@ -1074,7 +1074,7 @@ const DoorSection = ({
                                 <Text
                                     font="/fonts/CabinSketch-Bold.ttf"
                                     fontSize={0.25}
-                                    color="#111111"
+                                    color="#3C3489"
                                     anchorX="center"
                                     anchorY="bottom"
                                     position={[0, -0.02, 0]}
@@ -1084,7 +1084,7 @@ const DoorSection = ({
                                 <Text
                                     font="/fonts/CabinSketch-Bold.ttf"
                                     fontSize={0.25}
-                                    color="#111111"
+                                    color="#3C3489"
                                     anchorX="center"
                                     anchorY="top"
                                     position={[0, +0.02, 0]}
@@ -1098,7 +1098,7 @@ const DoorSection = ({
                                 <Text
                                     font="/fonts/CabinSketch-Bold.ttf"
                                     fontSize={0.25}
-                                    color="#111111"
+                                    color="#3C3489"
                                     anchorX="center"
                                     anchorY="bottom"
                                     position={[0, -0.02, 0]}
@@ -1108,7 +1108,7 @@ const DoorSection = ({
                                 <Text
                                     font="/fonts/CabinSketch-Bold.ttf"
                                     fontSize={0.25}
-                                    color="#111111"
+                                    color="#3C3489"
                                     anchorX="center"
                                     anchorY="top"
                                     position={[0, +0.03, 0]}
@@ -1121,7 +1121,7 @@ const DoorSection = ({
                             <Text
                                 font="/fonts/CabinSketch-Bold.ttf"
                                 fontSize={0.30}
-                                color="#111111"
+                                color="#3C3489"
                                 anchorX="center"
                                 anchorY="middle"
                                 position={[0, 0, 0.01]}
@@ -1133,7 +1133,7 @@ const DoorSection = ({
                             <Text
                                 font="/fonts/CabinSketch-Bold.ttf"
                                 fontSize={0.25}
-                                color="#111111"
+                                color="#3C3489"
                                 anchorX="center"
                                 anchorY="middle"
                                 position={[0, 0, 0.01]}
